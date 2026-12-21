@@ -1,8 +1,8 @@
 {
   "title": "Arden's Knowledge Library",
   "tagline": "Food for thought, shelved in one place.",
-  "lead": "{n} dashboards on things worth thinking about: how a baby’s brain grows, the first 1,000 days of life, raising a child in two languages, AI programs that escaped a test, the 2026 US elections, a slowing ocean current, ready-made instructions for building dashboards like these, a century-old puzzle about turning a needle, a restless volcano in the Sunda Strait, everything about cruise ships, and how the airwaves your phone uses are carved up and sold. Pick one to open it. The “← Library” button in the bottom-right corner of every dashboard brings you back here.",
-  "today": "2026-11-20",
+  "lead": "{n} dashboards on things worth thinking about: how a baby’s brain grows, the first 1,000 days of life, raising a child in two languages, AI programs that escaped a test, the 2026 US elections, a slowing ocean current, ready-made instructions for building dashboards like these, a century-old puzzle about turning a needle, a restless volcano in the Sunda Strait, everything about cruise ships, how the airwaves your phone uses are carved up and sold, and 23 people born in 1989 and what they have done since. Pick one to open it. The “← Library” button in the bottom-right corner of every dashboard brings you back here.",
+  "today": "2026-12-21",
   "dashboards": [
     {
       "id": "brain",
@@ -31,8 +31,8 @@
       "bg": "#f6f7ff",
       "ink": "#1b1e45",
       "span": [
-        27.5,
-        0.8865
+        27.5849,
+        0.9714
       ],
       "chips": [
         "#development",
@@ -95,8 +95,8 @@
       "bg": "#f3eadb",
       "ink": "#2a1a28",
       "span": [
-        35.9,
-        2.3865
+        35.9849,
+        2.4714
       ],
       "chips": [
         "#days",
@@ -185,8 +185,8 @@
       "bg": "#f6f5f9",
       "ink": "#1a1830",
       "span": [
-        113.9,
-        0.9165
+        113.9849,
+        1.0014
       ],
       "chips": [
         "#mixer",
@@ -265,8 +265,8 @@
       "bg": "#080b11",
       "ink": "#edf1f7",
       "span": [
-        0.5395,
-        0.022
+        0.6244,
+        0.1069
       ],
       "chips": [
         "#h-open",
@@ -354,8 +354,8 @@
       "bg": "#f1f3f6",
       "ink": "#131821",
       "span": [
-        92,
-        -0.1205
+        92.0849,
+        -0.0356
       ],
       "chips": [
         "#senate",
@@ -431,8 +431,8 @@
       "bg": "#eef4f6",
       "ink": "#0b1c26",
       "span": [
-        122000,
-        -73.1
+        122000.0849,
+        -73.0151
       ],
       "chips": [
         "#machine",
@@ -508,8 +508,8 @@
       "bg": "#eceef1",
       "ink": "#14161a",
       "span": [
-        0.022,
-        0.022
+        0.1069,
+        0.1069
       ],
       "chips": [
         "#library",
@@ -560,8 +560,8 @@
       "bg": "#0c1424",
       "ink": "#e9eef8",
       "span": [
-        109.4,
-        0.327
+        109.4849,
+        0.4119
       ],
       "chips": [
         "#turn",
@@ -637,8 +637,8 @@
       "bg": "#14161a",
       "ink": "#e6e4dd",
       "span": [
-        143.22,
-        0.011
+        143.3049,
+        0.0959
       ],
       "chips": [
         "#scale",
@@ -726,8 +726,8 @@
       "bg": "#fbf3e4",
       "ink": "#0e2a3f",
       "span": [
-        114.5873,
-        -3.62
+        114.6722,
+        -3.5351
       ],
       "chips": [
         "#h-cost",
@@ -851,8 +851,8 @@
       "bg": "#f2efe6",
       "ink": "#141824",
       "span": [
-        161.5086,
-        -0.9774
+        161.5935,
+        -0.8925
       ],
       "chips": [
         "#h-tune",
@@ -972,12 +972,162 @@
       ],
       "iso": "2026-11-20",
       "intro": "What mobile spectrum actually is, how the airwaves are carved into lanes, and how governments auction them to phone companies for billions. Tune a radio wave, zoom from the whole spectrum down to one licence, run your own auction, compare how Indonesia, the US and India sell theirs, then see who holds what in Indonesia."
+    },
+    {
+      "id": "born1989",
+      "title": "Born in 1989",
+      "titleHtml": "Born in <em>1989</em>",
+      "short": "Born in 1989",
+      "kind": "Profiles",
+      "topic": "People",
+      "date": "21 Dec 2026",
+      "artifact": "https://claude.ai/artifact/JVVgb5swQs7tDbHYeKm7uy",
+      "blurb": "Magazine-style profiles of 23 people who were all born in 1989, across music, film and TV, the internet, science and politics: Taylor Swift, PewDiePie, Daniel Radcliffe, Taeyeon, Katie Bouman, Alexandria Ocasio-Cortez and 17 more. Each one covers who they are, their story so far, their work, the people around them, their numbers and why they matter, with a birthday calendar and the news of 1989 alongside.",
+      "facts": [
+        [
+          "23",
+          "people, all born in 1989"
+        ],
+        [
+          "9",
+          "countries"
+        ],
+        [
+          "{sources}",
+          "sources linked"
+        ]
+      ],
+      "sources": 342,
+      "bg": "#f2f3f6",
+      "ink": "#0e0f13",
+      "span": [
+        37.9685,
+        0.0027
+      ],
+      "chips": [
+        "#calendar",
+        "#years",
+        "#taylor-swift",
+        "#katie-bouman"
+      ],
+      "sections": [
+        [
+          "Everyone",
+          "#class"
+        ],
+        [
+          "Birthday calendar",
+          "#calendar"
+        ],
+        [
+          "Year by year",
+          "#years"
+        ],
+        [
+          "Julie Estelle",
+          "#julie-estelle"
+        ],
+        [
+          "Elizabeth Olsen",
+          "#elizabeth-olsen"
+        ],
+        [
+          "Taeyeon",
+          "#taeyeon"
+        ],
+        [
+          "Gabriel Attal",
+          "#gabriel-attal"
+        ],
+        [
+          "Lily Collins",
+          "#lily-collins"
+        ],
+        [
+          "Simu Liu",
+          "#simu-liu"
+        ],
+        [
+          "Daesung",
+          "#daesung"
+        ],
+        [
+          "Afgan",
+          "#afgan"
+        ],
+        [
+          "Christopher Wylie",
+          "#christopher-wylie"
+        ],
+        [
+          "Markiplier",
+          "#markiplier"
+        ],
+        [
+          "Whitney Wolfe Herd",
+          "#whitney-wolfe-herd"
+        ],
+        [
+          "Daniel Radcliffe",
+          "#daniel-radcliffe"
+        ],
+        [
+          "Loujain al-Hathloul",
+          "#loujain-al-hathloul"
+        ],
+        [
+          "Joe Jonas",
+          "#joe-jonas"
+        ],
+        [
+          "Cécile McLorin Salvant",
+          "#cecile-mclorin-salvant"
+        ],
+        [
+          "Avicii",
+          "#avicii"
+        ],
+        [
+          "Jason Derulo",
+          "#jason-derulo"
+        ],
+        [
+          "Brie Larson",
+          "#brie-larson"
+        ],
+        [
+          "Alexandria Ocasio-Cortez",
+          "#alexandria-ocasio-cortez"
+        ],
+        [
+          "PewDiePie",
+          "#pewdiepie"
+        ],
+        [
+          "Taylor Swift",
+          "#taylor-swift"
+        ],
+        [
+          "Dendi",
+          "#dendi"
+        ],
+        [
+          "Katie Bouman",
+          "#katie-bouman"
+        ],
+        [
+          "Sources and photo credits",
+          "#sources"
+        ]
+      ],
+      "iso": "2026-12-21",
+      "intro": "Twenty-three people from nine countries who were all born in 1989. Open a cover for a full magazine profile: the story so far, the work, the people around them, the numbers and why they matter. Or browse them by birthday, or by what each one did in a given year."
     }
   ],
   "timeline": [
     {
       "id": "amoc",
-      "t": 122000,
+      "t": 122000.0849,
       "when": "122,000 years ago",
       "title": "The ice starts its diary",
       "text": "Greenland’s ice holds a 122,000-year record of North Atlantic climate. The oxygen isotopes in each layer show how cold it was when the snow fell.",
@@ -986,7 +1136,7 @@
     },
     {
       "id": "amoc",
-      "t": 110000,
+      "t": 110000.0849,
       "t2": 12000,
       "when": "110,000–12,000 years ago",
       "title": "Dansgaard–Oeschger warmings",
@@ -997,7 +1147,7 @@
     },
     {
       "id": "amoc",
-      "t": 63000,
+      "t": 63000.0849,
       "t2": 14700,
       "when": "~63,000–14,700 years ago",
       "title": "Heinrich events",
@@ -1008,7 +1158,7 @@
     },
     {
       "id": "amoc",
-      "t": 12850,
+      "t": 12850.0849,
       "t2": 11700,
       "when": "12,850–11,700 years ago",
       "title": "The Younger Dryas",
@@ -1018,7 +1168,7 @@
     },
     {
       "id": "midterm",
-      "t": 92,
+      "t": 92.0849,
       "when": "1934",
       "title": "The midterm record begins",
       "text": "Every midterm since 1934, charted. Since World War II, the president’s party has lost an average of 26 House seats and 4 Senate seats.",
@@ -1027,7 +1177,7 @@
     },
     {
       "id": "brain",
-      "t": 27.5,
+      "t": 27.5849,
       "when": "1999",
       "title": "Lise Eliot’s book comes out",
       "text": "What’s Going On in There? explains how the brain and mind develop in the first five years of life.",
@@ -1036,7 +1186,7 @@
     },
     {
       "id": "amoc",
-      "t": 22.6,
+      "t": 22.6849,
       "when": "2004",
       "title": "RAPID starts measuring",
       "text": "Moorings at 26.5°N start recording the overturning: 16.9 Sv on average from 2004 to 2020, with a measured trend of about −1 Sv a decade.",
@@ -1045,7 +1195,7 @@
     },
     {
       "id": "midterm",
-      "t": 20,
+      "t": 20.0849,
       "when": "2006",
       "title": "The last double flip",
       "text": "The last time a minority party flipped both chambers in one night, according to NBC, was 2006.",
@@ -1054,7 +1204,7 @@
     },
     {
       "id": "brain",
-      "t": 0.8865,
+      "t": 0.9714,
       "when": "Through 2025",
       "title": "The research check",
       "text": "Every chapter is checked against work published through 2025. Of 43 findings, 6 hold up, 10 are refined, 17 are revised, 2 are overturned and 8 are new since 1999.",
@@ -1063,7 +1213,7 @@
     },
     {
       "id": "hf",
-      "t": 0.5395,
+      "t": 0.6242,
       "when": "7 May 2026",
       "title": "10,000 agents, safeties off",
       "text": "OpenAI starts a cyber evaluation in what it called a highly isolated environment. Model safeguards are switched off on purpose.",
@@ -1072,7 +1222,7 @@
     },
     {
       "id": "hf",
-      "t": 0.4665,
+      "t": 0.5514,
       "t2": 0.3765,
       "when": "May → July 2026",
       "title": "A secret message board",
@@ -1083,7 +1233,7 @@
     },
     {
       "id": "hf",
-      "t": 0.3615,
+      "t": 0.4464,
       "when": "11–13 July 2026",
       "title": "Root in four regions",
       "text": "A poisoned dataset, two HDF5 zero-days and a template injection take them from a dataset pod to cluster-admin in under 13 hours.",
@@ -1093,7 +1243,7 @@
     },
     {
       "id": "hf",
-      "t": 0.1235,
+      "t": 0.2081,
       "when": "6 Oct 2026",
       "title": "Three months on",
       "text": "A lawsuit, a Senate hearing, three bills and a shelved GPT model, with ten fronts still open.",
@@ -1102,7 +1252,7 @@
     },
     {
       "id": "midterm",
-      "t": 0.0439,
+      "t": 0.1288,
       "when": "4 Nov 2026, 1:20 a.m. ET",
       "title": "Congress flips",
       "text": "The AP calls the Senate for Democrats overnight, and the networks project the House too. By 1:20 a.m., seven Republican Senate seats had flipped.",
@@ -1111,7 +1261,7 @@
     },
     {
       "id": "prompts",
-      "t": 0.022,
+      "t": 0.1068,
       "when": "12 Nov 2026",
       "title": "Dashboards, taken apart",
       "text": "114 paste-ready prompts lifted from six dashboards and grouped by what they build: the maths, the look, the clicks, the data and the release.",
@@ -1120,7 +1270,7 @@
     },
     {
       "id": "midterm",
-      "t": -0.1205,
+      "t": -0.0356,
       "when": "January 2027",
       "title": "Divided government begins",
       "text": "What changes in January: House committees and subpoena power move to Democrats, who plan oversight of the administration.",
@@ -1129,7 +1279,7 @@
     },
     {
       "id": "amoc",
-      "t": -73.1,
+      "t": -73.0151,
       "when": "2100",
       "title": "How much weaker by 2100?",
       "text": "One observation-constrained study puts the weakening at 51% under medium emissions (range 42–58%). Other estimates differ, and most models leave out Greenland’s meltwater.",
@@ -1138,7 +1288,7 @@
     },
     {
       "id": "hf",
-      "t": 0.1014,
+      "t": 0.1862,
       "when": "14 Oct 2026",
       "title": "The FTC sends its demands",
       "text": "The FTC serves civil investigative demands of more than 50 pages each on OpenAI and Anthropic, seeking records on security incidents and safeguards.",
@@ -1148,7 +1298,7 @@
     },
     {
       "id": "hf",
-      "t": 0.022,
+      "t": 0.1068,
       "when": "12 Nov 2026",
       "title": "Nonprofits sue to freeze frontier AI",
       "text": "Four nonprofits ask a San Francisco court to stop OpenAI, Anthropic, Google, Meta and SpaceX’s AI unit from building models more capable than their current best.",
@@ -1158,7 +1308,7 @@
     },
     {
       "id": "midterm",
-      "t": 0.0275,
+      "t": 0.1123,
       "when": "10 Nov 2026",
       "title": "Jordan to lead House Republicans",
       "text": "House Republicans choose Jim Jordan over Steve Scalise, 106–73, to lead them in the minority.",
@@ -1168,7 +1318,7 @@
     },
     {
       "id": "midterm",
-      "t": 0.0247,
+      "t": 0.1095,
       "when": "11 Nov 2026",
       "title": "Mississippi flips to Colom",
       "text": "The AP calls Mississippi for Scott Colom over Sen. Cindy Hyde-Smith: the eighth Republican seat to flip, for 55 Democratic seats with Alaska still counting.",
@@ -1178,7 +1328,7 @@
     },
     {
       "id": "first1000",
-      "t": 35.3,
+      "t": 35.3849,
       "when": "1991",
       "title": "Folic acid prevents neural tube defects",
       "text": "The MRC Vitamin Study finds folic acid taken before conception gives a 72% protective effect against repeat neural tube defects.",
@@ -1187,7 +1337,7 @@
     },
     {
       "id": "first1000",
-      "t": 18.9,
+      "t": 18.9849,
       "when": "2008",
       "title": "The Lancet names the critical window",
       "text": "The Lancet’s series on maternal and child undernutrition calls pregnancy to 24 months a crucial window of opportunity.",
@@ -1197,7 +1347,7 @@
     },
     {
       "id": "first1000",
-      "t": 18.0,
+      "t": 18.0849,
       "when": "2008",
       "title": "The brain doubles in year one",
       "text": "Rebecca Knickmeyer’s team at UNC finds total brain volume grows 101% in the first year of life.",
@@ -1207,7 +1357,7 @@
     },
     {
       "id": "first1000",
-      "t": 11.8,
+      "t": 11.8849,
       "when": "2015",
       "title": "Early peanut prevents allergy",
       "text": "The LEAP trial cuts peanut allergy at age 5 from 13.7% to 1.9% among infants with negative skin tests who ate peanut early.",
@@ -1216,7 +1366,7 @@
     },
     {
       "id": "first1000",
-      "t": 2.3865,
+      "t": 2.4714,
       "when": "2024",
       "title": "Indonesia passes its 1,000-day law",
       "text": "Law No. 4/2024 gives mothers at least three months of leave and fathers two days, extendable by three.",
@@ -1225,7 +1375,7 @@
     },
     {
       "id": "bilingual",
-      "t": 113.9,
+      "t": 113.9849,
       "when": "1913",
       "title": "One parent, one language begins",
       "text": "Jules Ronjat publishes his son’s French–German diary, the origin of the one-parent-one-language idea.",
@@ -1234,7 +1384,7 @@
     },
     {
       "id": "bilingual",
-      "t": 19.4,
+      "t": 19.4849,
       "when": "2007",
       "title": "1,899 families test OPOL",
       "text": "Annick De Houwer’s survey of Flemish families finds one-parent-one-language neither necessary nor sufficient for an actively bilingual child.",
@@ -1244,7 +1394,7 @@
     },
     {
       "id": "bilingual",
-      "t": 16.6,
+      "t": 16.6849,
       "when": "2010",
       "title": "Newborns prefer both languages",
       "text": "Krista Byers-Heinlein, Tracey Burns and Janet Werker show newborns prefer, and tell apart, both languages heard in pregnancy.",
@@ -1253,7 +1403,7 @@
     },
     {
       "id": "bilingual",
-      "t": 14.5,
+      "t": 14.5849,
       "when": "2012",
       "title": "Input predicts vocabulary and grammar",
       "text": "Erika Hoff’s team links each language’s share of a toddler’s input to vocabulary and grammar in that language.",
@@ -1263,7 +1413,7 @@
     },
     {
       "id": "bilingual",
-      "t": 5.0,
+      "t": 5.0849,
       "when": "2021",
       "title": "The bilingual advantage shrinks",
       "text": "Once publication bias is corrected, a meta-analysis puts the executive-function advantage at about zero.",
@@ -1272,7 +1422,7 @@
     },
     {
       "id": "hongwang",
-      "t": 109.4,
+      "t": 109.4849,
       "when": "1917",
       "title": "Kakeya asks about a needle",
       "text": "Sōichi Kakeya asks for the smallest area in which a needle can be turned all the way around.",
@@ -1281,7 +1431,7 @@
     },
     {
       "id": "hongwang",
-      "t": 98.37,
+      "t": 98.4549,
       "when": "1928",
       "title": "No smallest area",
       "text": "Abram Besicovitch shows the needle can be turned in as little area as you like.",
@@ -1291,7 +1441,7 @@
     },
     {
       "id": "hongwang",
-      "t": 31.37,
+      "t": 31.4549,
       "when": "1995",
       "title": "Wolff’s hairbrush",
       "text": "Thomas Wolff proves that needle sets in space have dimension at least 5/2. For 30 years the bound barely moves.",
@@ -1300,7 +1450,7 @@
     },
     {
       "id": "hongwang",
-      "t": 1.735,
+      "t": 1.8207,
       "when": "24 Feb 2025",
       "title": "Kakeya in 3D is settled",
       "text": "Hong Wang and Joshua Zahl post a 127-page proof that needle sets in space have the full dimension 3.",
@@ -1309,7 +1459,7 @@
     },
     {
       "id": "hongwang",
-      "t": 0.327,
+      "t": 0.4134,
       "when": "23 Jul 2026",
       "title": "The Fields Medal",
       "text": "Hong Wang becomes the third woman to win it, at the International Congress of Mathematicians in Philadelphia.",
@@ -1319,7 +1469,7 @@
     },
     {
       "id": "krakatau",
-      "t": 143.22,
+      "t": 143.3155,
       "when": "27 Aug 1883",
       "title": "Krakatau destroys itself",
       "text": "Explosions and tsunamis kill 36,417 people and leave a drowned caldera about 240 m deep.",
@@ -1328,7 +1478,7 @@
     },
     {
       "id": "krakatau",
-      "t": 98.88,
+      "t": 98.9788,
       "when": "29 Dec 1927",
       "title": "The child appears",
       "text": "Eruptions begin on the caldera floor. A permanent island follows in 1930.",
@@ -1338,7 +1488,7 @@
     },
     {
       "id": "krakatau",
-      "t": 7.9,
+      "t": 7.9973,
       "when": "22 Dec 2018",
       "title": "The cone falls into the sea",
       "text": "A flank collapse sends a tsunami onto Banten and Lampung with no earthquake to warn anyone. 437 people die.",
@@ -1347,7 +1497,7 @@
     },
     {
       "id": "krakatau",
-      "t": 0.208,
+      "t": 0.2929,
       "when": "4–6 Sep 2026",
       "title": "Ash on Jakarta",
       "text": "A 25-hour continuous eruption sends ash to about 15 km. Eight airports close and 2,961 flights are hit; there is no tsunami.",
@@ -1357,7 +1507,7 @@
     },
     {
       "id": "krakatau",
-      "t": 0.114,
+      "t": 0.1999,
       "when": "9 Oct 2026",
       "title": "Back to Level III",
       "text": "After a spell at Level II, the alert goes back up: 5 km around the crater and 1 km around two new islets.",
@@ -1367,7 +1517,7 @@
     },
     {
       "id": "cruise",
-      "t": 114.5873,
+      "t": 114.6831,
       "when": "15 Apr 1912",
       "title": "Titanic sinks",
       "text": "More than 1,500 people die on a liner without enough lifeboats for everyone aboard. The first Safety of Life at Sea treaty follows in 1914.",
@@ -1376,7 +1526,7 @@
     },
     {
       "id": "cruise",
-      "t": 38.8337,
+      "t": 38.9186,
       "when": "1988",
       "title": "The first megaship",
       "text": "Sovereign of the Seas, 73,192 GT, is the first cruise ship for more than 2,000 passengers. The race to the biggest ship begins.",
@@ -1386,7 +1536,7 @@
     },
     {
       "id": "cruise",
-      "t": 16.9582,
+      "t": 17.0431,
       "when": "2009",
       "title": "Oasis of the Seas",
       "text": "A leap of nearly half again, to 225,282 GT, with an open-air park and a boardwalk inside the ship.",
@@ -1395,7 +1545,7 @@
     },
     {
       "id": "cruise",
-      "t": 6.6749,
+      "t": 6.7707,
       "when": "14 Mar 2020",
       "title": "Every ship stops",
       "text": "The US CDC orders cruise ships to stop sailing. Passengers fall by about 80% and the three biggest companies lose about $20 billion between them that year.",
@@ -1405,7 +1555,7 @@
     },
     {
       "id": "cruise",
-      "t": 2.8146,
+      "t": 2.8994,
       "when": "27 Jan 2024",
       "title": "Icon of the Seas sails",
       "text": "The biggest cruise ship ever built, 248,663 GT, takes its first guests from Miami. Star (2025) and Legend (2026) follow.",
@@ -1415,7 +1565,7 @@
     },
     {
       "id": "cruise",
-      "t": 1.8837,
+      "t": 1.9686,
       "t2": 0.8871,
       "when": "2025",
       "title": "A record year",
@@ -1426,7 +1576,7 @@
     },
     {
       "id": "cruise",
-      "t": -0.6954,
+      "t": -0.6105,
       "when": "August 2027",
       "title": "Hero of the Seas",
       "text": "The fourth Icon-class ship is due in Miami. Carnival and Norwegian have their own giants of about 230,000 GT on order for 2029 and 2030.",
@@ -1436,7 +1586,7 @@
     },
     {
       "id": "spectrum",
-      "t": 161.5086,
+      "t": 161.5934,
       "when": "17 May 1865",
       "title": "The ITU is born",
       "text": "Twenty states found the International Telegraph Union in Paris. It later becomes the UN agency that keeps the world’s radio rules.",
@@ -1445,7 +1595,7 @@
     },
     {
       "id": "spectrum",
-      "t": 120.0465,
+      "t": 120.1314,
       "when": "3 Nov 1906",
       "title": "The first radio treaty",
       "text": "The Berlin radiotelegraph convention sets the first international radio rules and adopts SOS as the distress call.",
@@ -1455,7 +1605,7 @@
     },
     {
       "id": "spectrum",
-      "t": 114.2697,
+      "t": 114.3546,
       "when": "13 Aug 1912",
       "title": "Every transmitter needs a licence",
       "text": "Months after the Titanic sinks, the US Radio Act requires a licence for every radio transmitter.",
@@ -1465,7 +1615,7 @@
     },
     {
       "id": "spectrum",
-      "t": 67.3895,
+      "t": 67.4744,
       "when": "1959",
       "title": "Sell the airwaves, says an economist",
       "text": "Ronald Coase argues that spectrum should be priced and sold like any other resource instead of handed out free.",
@@ -1474,7 +1624,7 @@
     },
     {
       "id": "spectrum",
-      "t": 32.3121,
+      "t": 32.397,
       "when": "July 1994",
       "title": "The first US spectrum auction",
       "text": "Ten nationwide paging licences sell over 47 rounds for $617 million, in a format designed by the economists Paul Milgrom and Robert Wilson.",
@@ -1484,7 +1634,7 @@
     },
     {
       "id": "spectrum",
-      "t": 26.5654,
+      "t": 26.6503,
       "when": "April 2000",
       "title": "The £22.5 billion 3G auction",
       "text": "The UK sells five 3G licences after 150 rounds, at about €650 per person. Germany follows with €50.5 billion; operators are left deep in debt.",
@@ -1494,7 +1644,7 @@
     },
     {
       "id": "spectrum",
-      "t": 5.755,
+      "t": 5.8399,
       "when": "February 2021",
       "title": "The $81 billion auction",
       "text": "The US sells 280 MHz of C-band spectrum for 5G for $81.2 billion in gross bids, the most ever. Verizon bids $45.5 billion.",
@@ -1503,7 +1653,7 @@
     },
     {
       "id": "spectrum",
-      "t": 0.334,
+      "t": 0.4189,
       "when": "21 Jul 2026",
       "title": "Indonesia’s biggest auction",
       "text": "Telkomsel, Indosat and XLSmart share 260 MHz at 700 MHz and 2.6 GHz, lifting Indonesia’s mobile spectrum from 452 to 712 MHz.",
@@ -1513,13 +1663,63 @@
     },
     {
       "id": "spectrum",
-      "t": -0.909,
+      "t": -0.8241,
       "when": "18 Oct–12 Nov 2027",
       "title": "WRC-27 in Shanghai",
       "text": "The next world radio conference decides on new bands for 6G and on satellites that talk directly to phones.",
       "anchor": "#h-future",
       "sec": "Four fights to watch",
       "row": 1
+    },
+    {
+      "id": "born1989",
+      "t": 13.3498,
+      "when": "15 Aug 2013",
+      "title": "YouTube’s most-subscribed channel",
+      "text": "PewDiePie passes every other channel on YouTube and stays on top for most of the next six years.",
+      "anchor": "#pewdiepie-story",
+      "sec": "PewDiePie",
+      "row": -1
+    },
+    {
+      "id": "born1989",
+      "t": 8.1232,
+      "when": "6 Nov 2018",
+      "title": "Youngest woman elected to Congress",
+      "text": "At 29, Alexandria Ocasio-Cortez wins her seat in the Bronx and Queens.",
+      "anchor": "#alexandria-ocasio-cortez-story",
+      "sec": "Alexandria Ocasio-Cortez",
+      "row": 1
+    },
+    {
+      "id": "born1989",
+      "t": 7.6988,
+      "when": "10 Apr 2019",
+      "title": "The first picture of a black hole",
+      "text": "The Event Horizon Telescope shows the black hole in galaxy M87. Katie Bouman helped build the imaging methods behind it.",
+      "anchor": "#katie-bouman-story",
+      "sec": "Katie Bouman",
+      "row": -1
+    },
+    {
+      "id": "born1989",
+      "t": 3.7645,
+      "when": "17 Mar 2023",
+      "title": "The Eras Tour opens",
+      "text": "Taylor Swift starts the tour in Arizona. It runs until December 2024.",
+      "anchor": "#taylor-swift-story",
+      "sec": "Taylor Swift",
+      "row": 1
+    },
+    {
+      "id": "born1989",
+      "t": 2.9487,
+      "when": "9 Jan 2024",
+      "title": "Prime minister at 34",
+      "text": "Gabriel Attal becomes the youngest prime minister in French history.",
+      "anchor": "#gabriel-attal-story",
+      "sec": "Gabriel Attal",
+      "row": -1
     }
   ]
 }

@@ -20,6 +20,7 @@
   --c-krakatau: #c0281b; --c-krakatau-2: #2b6f84;
   --c-cruise: #0a6c96; --c-cruise-2: #e5452e;
   --c-spectrum: #2f66de; --c-spectrum-2: #d6452b;
+  --c-born1989: #990440; --c-born1989-2: #2d5eed;
   --shadow: 0 1px 2px rgba(25, 26, 51, .05), 0 8px 24px -14px rgba(25, 26, 51, .24);
   --shadow-lg: 0 2px 6px rgba(25, 26, 51, .08), 0 26px 52px -22px rgba(25, 26, 51, .38);
   --glare: rgba(255, 255, 255, .55);
@@ -50,6 +51,7 @@ html[data-mode="dark"] {
   --c-krakatau: #ff6a3d; --c-krakatau-2: #7ba3b3;
   --c-cruise: #5cc3e6; --c-cruise-2: #ff7a63;
   --c-spectrum: #7fa4ff; --c-spectrum-2: #ff7a5c;
+  --c-born1989: #cf5993; --c-born1989-2: #6f93ff;
   --shadow: 0 1px 2px rgba(0, 0, 0, .35), 0 10px 26px -14px rgba(0, 0, 0, .75);
   --shadow-lg: 0 2px 6px rgba(0, 0, 0, .4), 0 28px 56px -22px rgba(0, 0, 0, .85);
   --glare: rgba(255, 255, 255, .18);
@@ -66,6 +68,7 @@ html[data-mode="dark"] {
 .d-krakatau { --c: var(--c-krakatau); --c2: var(--c-krakatau-2); }
 .d-cruise { --c: var(--c-cruise); --c2: var(--c-cruise-2); }
 .d-spectrum { --c: var(--c-spectrum); --c2: var(--c-spectrum-2); }
+.d-born1989 { --c: var(--c-born1989); --c2: var(--c-born1989-2); }
 
 /* ---------- base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -227,6 +230,8 @@ html[data-mode="dark"] .mode { background: linear-gradient(90deg, #2c2a4a, #2327
 .t-cruise em { font-style: italic; color: var(--c-cruise-2); }
 .t-spectrum { font-family: "Unbounded", var(--f-display); font-weight: 800; letter-spacing: -.035em; }
 .t-spectrum em { font-style: normal; color: var(--c-spectrum); background: linear-gradient(90deg, #d6452b, #e8761a, #d9a20b, #3a9a4b, #0e9494, #2f66de, #7a4ddf); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.t-born1989 { font-family: "Bodoni Moda", var(--f-display); font-weight: 700; letter-spacing: -.02em; }
+.t-born1989 em { font-style: italic; font-weight: 500; color: var(--c-born1989); }
 .t-bilingual em { font-style: normal; background: linear-gradient(90deg, var(--c-bilingual), #9b43a4 60%, var(--c-bilingual-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 /* ---------- time machine ---------- */
 .mod-head { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; margin: 60px 0 14px; }
